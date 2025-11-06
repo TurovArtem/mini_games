@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Awesome Game Menu</string>
+    <string name="play">Играть</string>
+    <string name="settings">Настройки</string>
+    <string name="authors">Авторы</string>
+    <string name="exit">Выход</string>
+
+    <!-- Строки для настроек -->
+    <string name="theme_title">Тема приложения</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Темная</string>
+    <string name="sound_on">Звук включен</string>
+    <string name="sound_off">Звук выключен</string>
+
+    <!-- Строки для авторов -->
+    <string name="authors_list">Разработчики:\n\nИван Иванов\nПетр Петров\n\nДизайнер:\nМария Сидорова</string>
+</resources>
